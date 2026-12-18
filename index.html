@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gambler's Gambit — ShadowPop Games</title>
+<meta name="description" content="Gambler's Gambit: a casino-themed roguelike tower defence game for Android by ShadowPop Games.">
+<link rel="icon" href="img/logo.png">
+<style>
+  :root{
+    --felt:#3a0d17; --felt2:#4a1220; --crimson:#c9314f; --crimson-dk:#8e1c33;
+    --gold:#f0b724; --gold-txt:#f7e3ae; --cream:#fdf3d8; --ink:#1a0a0f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Trebuchet MS",system-ui,sans-serif;color:var(--cream);line-height:1.5;
+    background-color:var(--felt);
+    background-image:
+      linear-gradient(45deg,var(--felt2) 25%,transparent 25%,transparent 75%,var(--felt2) 75%),
+      linear-gradient(45deg,var(--felt2) 25%,transparent 25%,transparent 75%,var(--felt2) 75%);
+    background-size:56px 56px;background-position:0 0,28px 28px;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:32px 20px 48px}
+  header{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:center}
+  .art{flex:0 1 340px;border:5px solid var(--ink);border-radius:22px;overflow:hidden;
+       box-shadow:0 0 0 3px var(--gold),0 18px 40px rgba(0,0,0,.55);transform:rotate(-2deg)}
+  .art img{display:block;width:100%;height:auto}
+  .intro{flex:1 1 360px;text-align:center}
+  .intro img.logo{width:min(440px,100%);height:auto;filter:drop-shadow(0 6px 0 rgba(0,0,0,.35))}
+  .tag{font-size:1.2rem;color:var(--gold-txt);margin:14px 0 22px}
+  .btn{display:inline-block;background:linear-gradient(#2ec46a,#1f9a4f);color:#fff;font-weight:800;
+       font-size:1.15rem;text-decoration:none;padding:14px 28px;border-radius:999px;
+       border:4px solid var(--ink);box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 6px 0 var(--ink);
+       text-shadow:0 2px 0 rgba(0,0,0,.4);transition:transform .1s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn:active{transform:translateY(3px);box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 2px 0 var(--ink)}
+  .note{font-size:.85rem;opacity:.75;margin-top:10px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:48px}
+  .card{background:var(--cream);color:var(--ink);border:4px solid var(--ink);border-radius:16px;padding:18px;
+        box-shadow:0 6px 0 var(--ink)}
+  .card .suit{font-size:1.8rem;line-height:1}
+  .card h3{margin:6px 0 4px;font-size:1.1rem}
+  .red{color:var(--crimson)}
+  footer{margin-top:52px;text-align:center;font-size:.9rem;opacity:.85}
+  footer a{color:var(--gold-txt)}
+  footer p+p{margin-top:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="art"><img src="img/jolly.jpg" alt="Jolly, the Joker host of Gambler's Gambit, on her golden throne" width="499" height="700"></div>
+    <div class="intro">
+      <img class="logo" src="img/logo.png" alt="Gambler's Gambit — Tower Defence">
+      <p class="tag">Stack the deck, build your crew and defend the casino floor in a card-driven roguelike tower defence.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.shadowpopgames.gamblersgambit">Get it on Google Play</a>
+      <p class="note">Android · Free to play · In-app purchases and ads</p>
+    </div>
+  </header>
+
+  <section class="cards" aria-label="Features">
+    <div class="card"><div class="suit red">♦</div><h3>Five machines</h3><p>Diamonds, Clubs, Hearts, Spades and the Joker, each with its own twist on every card pick.</p></div>
+    <div class="card"><div class="suit">♣</div><h3>Build your crew</h3><p>Collect characters, rank them up and mix suits for synergy bonuses.</p></div>
+    <div class="card"><div class="suit red">♥</div><h3>Every run is a gamble</h3><p>Pick cards wave by wave. Risk it for a bigger payout, or play it safe.</p></div>
+    <div class="card"><div class="suit">♠</div><h3>Endless mode</h3><p>Cleared the casino? See how long your crew can hold out.</p></div>
+  </section>
+
+  <footer>
+    <p>Made by two hobbyists as <strong>ShadowPop Games</strong>.</p>
+    <p>Contact: <a href="mailto:shadowpopgd@gmail.com">shadowpopgd@gmail.com</a></p>
+  </footer>
+</div>
+</body>
+</html>
